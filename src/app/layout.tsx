@@ -27,7 +27,23 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <header className="w-full px-6 py-4 flex justify-between items-center border-b border-neutral-800 bg-black/90 backdrop-blur sticky top-0 z-50">
+          <div className="text-2xl font-bold tracking-tight text-white">MERN Stack Developer</div>
+          <nav>
+            <ul className="flex gap-8 text-lg font-medium">
+              <li><a href="#about" className="hover:text-black hover:bg-white transition-colors">About</a></li>
+              <li><a href="#projects" className="hover:text-black hover:bg-white transition-colors">Projects</a></li>
+              <li><a href="#skills" className="hover:text-black hover:bg-white transition-colors">Skills</a></li>
+              <li><a href="#contact" className="hover:text-black hover:bg-white transition-colors">Contact</a></li>
+            </ul>
+          </nav>
+        </header>
+        <main className="min-h-[80vh] px-4 md:px-0 max-w-3xl mx-auto py-10">
+          {children}
+        </main>
+        <footer className="w-full text-center py-6 border-t border-neutral-800 text-neutral-400 text-sm bg-black/90">
+          © {new Date().getFullYear()} MERN Stack Developer. All rights reserved.
+        </footer>
       </body>
     </html>
   );
